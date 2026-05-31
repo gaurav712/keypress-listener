@@ -1,3 +1,5 @@
+> **Note:** This project is moved to Codeberg: https://codeberg.org/gaurav712/keypress-listener
+
 # Keyboard Listener
 
 A simple C program that listens for specific keyboard key presses and executes commands when those keys are pressed.
